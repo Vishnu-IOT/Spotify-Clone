@@ -1,0 +1,70 @@
+body{
+    background-image: url(images/bgimagenet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+}
+.maindiv{
+    /* border-style: dashed; */
+    background-color: black;
+    display: inline-flex;
+    justify-content: center;
+    margin: 200px 450px;
+    border-radius: 2ch;
+    box-shadow: 11px 11px 66px 8px rgba(246,244,244,0.72);
+    -webkit-box-shadow: 11px 11px 66px 8px rgba(246,244,244,0.72);
+    -moz-box-shadow: 11px 11px 66px 8px rgba(246,244,244,0.72);
+}
+.div1{
+    height: 300px;
+    width: 300px;
+    /* border-style: dotted; */
+    text-align: center;
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+}
+.div1 img{
+    /* border-style: dashed; */
+    margin: 30px 25px 0px;
+    height: 50px;
+}
+.div1 button{
+    background-color: lightgreen;
+    padding: 8px 50px;
+    margin-top: 20px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.div2{
+    height: 300px;
+    width: 300px;
+    text-align: center;
+    border-left-style:solid;
+    border-color: rgba(205, 197, 197, 0.827);
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    /* font-size: 15px; */
+}
+.div2 p{
+    font-size: 12px;
+    text-align: center;
+    margin: 0 30px;
+    color: white;
+}
+.divlogo{
+    /* border-style: dashed; */
+    margin: 50px 90px 0;
+    display: flex;
+    width: 120px;
+    height: 120px;
+}
+.divlogo img{
+    width: 120px;
+    height: 120px;
+    border-radius: 1ch;
+    box-shadow: 0px 0px 78px -10px rgba(255, 255, 255, 0.75);
+}

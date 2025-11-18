@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Login</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="logins.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Delius&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="login">
+        <div class="logo">
+            <img src="images/logo.png" alt="none">
+        </div>
+        <h1>Welcome Back!</h1>
+        <form>
+            <label for="email" style="margin-right: 160px;"><b>Email or username</b></label><br>
+            <input type="text" name="email" class="btns"><br>
+            <button type="button" class="btn" style="background-color: rgb(107, 238, 105); border: none; color: black;" onclick="login()"><b>Log In</b></button>
+        </form>
+        <p>or</p>
+        <button type="button" class="btn"><b>Continue with phone number</b></button><br>
+        <button type="button" class="btn"> <i class="fa fa-google"></i> <b>Continue with Google</b></button><br>
+        <button type="button" class="btn"><b>Continue with Facebook</b></button><br>
+        <h4 style="color: grey;">Don't have an account?</h4>
+        <h4><a href="#" st><b>Sign up</b></a></h4>
+        <p style="color: grey;">This site is protected by reCAPTCHA and the Google <a href="">Privacy Policy</a> and <a href="">Terms of Service</a> apply.</p>
+    </div>
+    <script>
+       function login(){ location.href="home.html"};
+    </script>
+</body>
+</html>

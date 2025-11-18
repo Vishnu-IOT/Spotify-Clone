@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="spotify.css">
+    <link rel="icon" href="images/favion_logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Delius&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="maindiv">
+        <div class="div1">
+            <img src="images/logoimage.png" alt="Spotify">
+            <p>Millions of Songs.<br>Free on Spotify.</p>
+            <button type="button" onclick="login()" ><b>Log In</b></button>
+            <p><b>New to Spotify? </b><a href="#" style="color: white;">Sign up free</a><br>Settings</p>
+        </div>
+        <div class="div2">
+            <div class="divlogo">
+                <img src="images/favion_logo.png" alt="QR Code">
+            </div>
+            <h4>Scan QR Code to Login</h4>
+            <p>Open your Mobile Phone, Open the Camera or QR Code Scanner app to scan this code</p>
+        </div>
+    </div>
+    <script>
+       function login(){ location.href="login.html"};
+    </script>
+</body>
+</html>

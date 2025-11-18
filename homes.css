@@ -1,0 +1,430 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+.maindiv{
+    /* border-style: solid; */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items:center;
+    background-color: black;
+    color: white;
+    
+}
+.div1{
+    margin: 10px;
+    /* border-style: dashed; */
+}
+.div1 img{
+    height: 40px;
+}
+.div2{
+    margin:10px ;
+    /* border-style: dashed; */
+}
+.div2 i{
+    border-style: solid;
+    /* display: flex; */
+    border-radius: 100%;
+    height: 40px;
+    width: 40px;
+    color: rgb(249, 245, 245);
+    font-size: 30px;
+}
+.div3{
+    margin:20px 10px;
+    /* border-style: dashed; */
+}
+.div3 input{
+    padding: 8px 70px;
+    border-radius: 50px;
+}
+.empty{
+    margin-right: 400px;
+}
+.div4{
+    border:none;
+    border-radius: 25px;
+    padding: 15px 25px;
+    margin-right: 10px;
+    color: aliceblue;
+    background-color: #1cd45e;;
+}
+.div4 p{
+    color: black;
+}
+.div4:hover,.div6:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #1db954;
+}
+.div5{
+    color: grey;
+    margin: 0px 15px;
+    font-size: 20px;
+}
+.div5:hover{
+    color: aliceblue;
+    transform: scale(1.05);
+    text-shadow: #1db954 1px 0 10px;
+}
+.div6{
+    border:none;
+    border-radius: 25px;
+    padding: 15px 25px;
+    margin-right: 10px;
+    color: rgb(14, 14, 15);
+    background-color: #1cd45e;;
+}
+.mainhamburger{
+    display: none;
+}
+#hamburger{
+    display: none;
+    color: white;
+    background-color: #060606;
+    border-radius: 10px;
+    top: 68px; 
+    right: 10px;
+    position: absolute;
+    padding: 5px;
+    width: 740px;
+    /* height: 100v; */
+    /* z-index: 1000; */
+}
+#hamburger ul li{
+    padding: 10px 5px;
+    text-align: center;
+}
+
+/* grid listing */
+.maingrid{
+    display: flex;
+    color: aliceblue; 
+    margin-top: 70px;
+}
+.library{
+    position: fixed;
+    width: 230px;
+    height: 100vh;
+    color: aliceblue;
+    background-color: rgb(49, 48, 48);
+    border-radius: 10px;
+    padding:10px 10px;
+}
+.playlist{
+    border-radius: 20px;
+    
+    height: 200px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.playlists{
+    border-radius: 20px;
+    margin: 20px 0;
+    padding: 12px 8px;
+    background-color: rgb(77, 74, 73);
+}
+
+.playlists button{
+    border:none;
+    border-radius: 20px;
+    background-color: aliceblue;
+    color: black;
+    padding: 10px;
+    cursor: pointer;
+}
+.music{
+    display: block;
+    color: aliceblue;
+    margin-left: 260px;
+    background-color: rgb(49, 48, 48);
+    border-radius: 10px;
+}
+.parent {
+    /* border-style:dashed; */
+    margin: 0px 10px;
+    display: flex;
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+    color: white;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    width: 1250px;
+}
+
+.divs1{
+    cursor: pointer;
+    border-radius: 20px;
+    grid-area: 2 / 2 / 3 / 3;
+    /* border-style:dashed ; */
+    height: 280px;
+    width: 200px;
+}
+.divs1:hover,.divs2:hover,.divs3:hover,.divs4:hover{
+    background-color: rgb(101, 99, 97);
+    /* transform: scale(1.05); */
+    /* box-shadow: 0 0 15px #1db954; */
+    
+}
+.p{
+    margin-left: 9px;
+    /* margin-top: 0px; */
+}
+.image{
+    border-radius: 20px;
+    margin: 8px 8px 8px 8px ;
+    object-fit: cover;
+    height: 200px;
+    width: 184px;
+    /* border-style: dashed; */
+}
+
+.divs2 {
+    grid-area: 2 / 3 / 3 / 4;
+    border-radius: 20px;
+    /* border-style:dashed; */
+    height: 280px;
+    width: 200px;
+ }
+.divs3 { 
+    grid-area: 2 / 4 / 3 / 5;
+    border-radius: 20px;
+    /* border-style:dashed ; */
+    height: 280px;
+    width: 200px;
+}
+.divs4 {
+     grid-area: 2 / 5 / 3 / 6;
+     border-radius: 20px;
+    /* border-style:dashed; */
+    height: 280px;
+    width: 200px;
+
+}
+.foot{
+    margin: 20px 30px;
+    width: 1200px;
+}
+.footerparent{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 100px;
+}
+.footerparent div ul{
+    list-style: none;
+}
+.footerparent div ul li{
+    padding: 7px;
+}
+.icons{
+    position: fixed;
+    top: 580px;
+    width: 760px ;
+    height: 50px;
+    text-align: center;
+    justify-content: space-between;
+    padding-top: 10px;
+    background-color: transparent;
+    background-color: black;
+    color: rgb(199, 188, 188);
+    font-size: 20px;
+    display: none;
+}
+.icons div{
+    margin: 0px 20px;
+}
+
+@media screen and (max-width: 768px) {
+  
+  /* Header */
+  html,body{
+    overflow-x: hidden;
+  }
+  .maindiv {
+    flex-direction: row;
+    height: 48px;
+    width: 750px;
+    padding: 10px;
+  }
+  .empty{
+    margin-right: 190px;
+  }
+
+  .div3 input {
+    width: 80%;
+    padding: 8px 30px;
+  }
+
+  .div4 {
+    padding: 10px 15px;
+    font-size: 14px;
+    display:none
+  }
+  .div5,.ver{
+    display: none;
+  }
+  .mainhamburger{
+    display: flex;
+  }
+
+
+  /* Sidebar */
+  .maingrid{
+    display: flex;
+    color: aliceblue; 
+    margin-top: 70px;
+}
+  .library {
+    /* position: fixed;
+    width: 170px;
+    height: 100vh;
+    margin-left: 10px; */
+    display: none;
+  }
+
+  /* Music Section */
+  .music {
+    margin: 0px 10px;
+    margin-bottom: 60px;
+    width: 750px;
+  }
+
+  .parent {
+    width: 730px;
+    overflow-x: scroll;
+    justify-content: flex-start;
+  }
+
+  .divs1, .divs2, .divs3, .divs4 {
+    width: 160px;
+    height: 240px;
+  }
+
+  .image {
+    width: 140px;
+    height: 170px;
+  }
+  .foot{
+    margin: 20px 30px;
+    width: 690px;
+  }
+
+  .footerparent {
+    flex-direction: row;
+    margin:0px 20px;
+    
+  }
+  .footerparent div{
+    margin: 0px 10px;
+  }
+  .footerparent div i{
+    font-size: 8px;
+    
+  }
+  .icons{
+    /* position: fixed; */
+    display: flex;
+    color: aliceblue;
+  }
+}
+
+/* For small mobile screens (≤320px) */
+@media screen and (max-width: 430px) {
+
+  body {
+    overflow-x: hidden;
+    font-size: 12px;
+  }
+
+  .maindiv {
+    flex-direction: row;
+    height: 38px;
+    width: 320px;
+    text-align: center;
+    align-items: center;
+
+    /* flex-direction: row;
+    height: 48px;
+    width: 750px;
+    padding: 10px; */
+  }
+  #hamburger{
+    width: 320px;
+  }
+  .empty,.div6,.div2{
+    display: none;
+  }
+
+  .div1 img {
+    height: 30px;
+  }
+
+  .div2 i {
+    height: 30px;
+    width: 30px;
+    font-size: 20px;
+  }
+
+  .div3 input {
+    width: 90%;
+    padding: 6px 15px;
+    font-size: 12px;
+  }
+
+  .div4 {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  /* Hide sidebar completely */
+  .library {
+    display: none;
+  }
+
+  .music {
+    margin: 0px 10px;
+    width: 300px;
+    margin-bottom: 60px;
+  }
+  .parent {
+    width: 280px;
+    overflow-x: scroll;
+    justify-content: flex-start;
+  }
+
+  .divs1, .divs2, .divs3, .divs4 {
+    width: 120px;
+    height: fit-content;
+  }
+
+  .image {
+    width: 110px;
+    height: 120px;
+  }
+  .foot{
+    margin: 20px 10px;
+    width: 280px;
+  }
+
+  .footerparent {
+    display: block;
+    justify-content: center;
+    /* font-size: 12px; */
+  }
+  .icons{
+    /* position: fixed; */
+    display: flex;
+    color: aliceblue;
+    width: 320px;
+  }
+}
